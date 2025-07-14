@@ -881,10 +881,6 @@ class DiskCalvinDataset(BaseCalvinDataset):
                 episode_lookup.append(idx)
         return np.array(episode_lookup)
 
-
-
-
-
 def load_pkl(filename: Path) -> Dict[str, np.ndarray]:
     with open(filename, "rb") as f:
         return pickle.load(f)
