@@ -651,3 +651,11 @@ We thank [OpenVLA](https://github.com/openvla/openvla) for their open-sourced wo
 
 
 
+
+
+## Deployment
+This software is designed for local self-hosting.
+No official managed cloud service is offered.
+You are responsible for your own infrastructure security.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
