@@ -668,3 +668,12 @@ Do not commit secrets to code.
 Add examples for new API endpoints.
 ## 📄 License
 MIT
+
+
+## 🔌 Extension Notes
+Compatibility varies by runtime version.
+Check release notes before upgrade.
+## 🤝 Contributing
+Feature requests and compatibility fixes are welcomed.
+## 📄 License
+MIT
